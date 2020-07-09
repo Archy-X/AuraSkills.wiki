@@ -1,7 +1,7 @@
 # **Stats Info**
 There are 6 different stats that are upgraded through skills:
 
-**Health** - Increases max HP of player
+## **Health** - Increases max HP of player
 * Modifies Attribute.GENERIC_MAX_HEALTH
 * Applied on PlayerJoinEvent, health stat changes, and config reloads
 * How Health is calculated based on stat level:
@@ -12,5 +12,6 @@ There are 6 different stats that are upgraded through skills:
   * If "health.health-scaling" is set to true, the amount of hearts displays on the player's screen is affected by their max health, preventing a player's health from blocking their entire screen. This means that the amount of hearts the player sees will not be 1 heart = 2 HP if their health is greater than 20.0
   * Health scaling caps at a maximum of 2 full rows of hearts
 * **HP Indicator Scaling**
+  * Changed through config option "health.hp-indicator-scaling"
   * HP Indicator Scaling is the amount the player's raw attribute health should be multiplied by to get the displayed HP on the action bar.
   * The default value of 5 makes it so that 20.0 raw HP = 100 Displayed Action Bar HP
