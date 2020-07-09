@@ -1,7 +1,8 @@
 # **Stats Info**
 There are 6 different stats that are upgraded through skills:
 
-## **Health** - Increases max HP of player
+## **Health**
+Health increases the max HP of the player
 * Modifies Attribute.GENERIC_MAX_HEALTH
 * Applied on PlayerJoinEvent, health stat changes, and config reloads
 * How Health is calculated based on stat level:
