@@ -6,7 +6,7 @@ Health increases the max HP of the player.
 * Modifies Attribute.GENERIC_MAX_HEALTH
 * Applied on PlayerJoinEvent, health stat changes, and config reloads
 * How Health is calculated based on stat level:
-  * Attribute.GENERIC_MAX_HEALTH = 20.0 + (Stat.HEALTH * Setting.HEALTH_MODIFIER)
+  * `Attribute.GENERIC_MAX_HEALTH = 20.0 + (Stat.HEALTH * Setting.HEALTH_MODIFIER)`
   * Where Stat.HEALTH is the Health Stat Level visible with /stats and Setting.HEALTH_MODIFIER is the config option "health.modifier" (Default value 0.5)
   * A "health.modifier" of 1.0 means that every Health Stat Level increases player HP by 1.0
 * **Health Scaling:**
@@ -21,7 +21,7 @@ Health increases the max HP of the player.
 Strength increases the damage a player does in attacks
 * Strength is applied on EntityDamageByEntityEvent
 * How damage is calculated from strength:
-  * Damage = InitialDamage + (Stat.STRENGTH * Setting.STRENGTH_MODIFIER)
+  * `Damage = InitialDamage + (Stat.STRENGTH * Setting.STRENGTH_MODIFIER)`
   * Where Stat.Strength is the Strength Stat Level visible with /stats and Setting.STRENGTH_MODIFIER is the config option "strength.modifier" (Default value 0.1)
 
 ## **Toughness**
@@ -29,6 +29,6 @@ Toughness decreases the damage dealt by enemy attacks
 * Modifies Attribute.GENERIC_ARMOR
 * Applied on PlayerJoinEvent, stat changes, and config reloads
 * How Toughness is calculated:
-  * Attribute.GENERIC_ARMOR = Stat.TOUGHNESS * Setting.TOUGHNESS_MODIFIER
+  * `Attribute.GENERIC_ARMOR = Stat.TOUGHNESS * Setting.TOUGHNESS_MODIFIER`
   * Where Stat.Toughness is the Toughness Stat Level visible with /stats and Setting.Toughness_MODIFIER is the config option "toughness.modifier" (Default value 0.1)
 
