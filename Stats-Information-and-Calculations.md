@@ -2,7 +2,7 @@
 There are 6 different stats that are upgraded through skills:
 
 ## **Health**
-Health increases the max HP of the player
+Health increases the max HP of the player.
 * Modifies Attribute.GENERIC_MAX_HEALTH
 * Applied on PlayerJoinEvent, health stat changes, and config reloads
 * How Health is calculated based on stat level:
@@ -16,3 +16,19 @@ Health increases the max HP of the player
   * Changed through config option "health.hp-indicator-scaling"
   * HP Indicator Scaling is the amount the player's raw attribute health should be multiplied by to get the displayed HP on the action bar.
   * The default value of 5 makes it so that 20.0 raw HP = 100 Displayed Action Bar HP
+
+## **Strength**
+Strength increases the damage a player does in attacks
+* Strength is applied on EntityDamageByEntityEvent
+* How damage is calculated from strength:
+  * Damage = InitialDamage + (Stat.STRENGTH * Setting.STRENGTH_MODIFIER)
+  * Where Stat.Strength is the Strength Stat Level visible with /stats and Setting.STRENGTH_MODIFIER is the config option "strength.modifier" (Default value 0.1)
+
+## **Toughness**
+Toughness decreases the damage dealt by enemy attacks
+* Modifies Attribute.GENERIC_ARMOR
+* Applied on PlayerJoinEvent, stat changes, and config reloads
+* How Toughness is calculated:
+  * Attribute.GENERIC_ARMOR = Stat.TOUGHNESS * Setting.TOUGHNESS_MODIFIER
+  * Where Stat.Toughness is the Toughness Stat Level visible with /stats and Setting.Toughness_MODIFIER is the config option "toughness.modifier" (Default value 0.1)
+
