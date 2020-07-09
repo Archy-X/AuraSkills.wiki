@@ -32,3 +32,32 @@ Toughness decreases the damage dealt by enemy attacks
   * `Attribute.GENERIC_ARMOR = Stat.TOUGHNESS * Setting.TOUGHNESS_MODIFIER`
   * Where Stat.Toughness is the Toughness Stat Level visible with /stats and Setting.Toughness_MODIFIER is the config option "toughness.modifier" (Default value 0.1)
 
+## **Regeneration**
+Regeneration increases natural regeneration rate
+* Two options: _Vanilla_ or _Custom_
+* **Vanilla**
+  * Used when "regeneration.custom-regen-mechanics" is set to false
+  * Changes the amount regenerated on EntityRegainHealthEvent if regain reason equals RegainReason.SATIATED
+  * If player saturation is greater than 0:
+    * `AmountRegenerated = VanillaAmount + (Stat.REGENRATION * Setting.SATURATED_MODIFIER)`
+    * Where Stat.REGENERATION is the Stat Level and Setting.SATURATED_MODIFIER is the config option "regeneration.saturated-modifier" (Default value 0.05)
+  * If player hunger is full (20) but saturation = 0:
+    * `AmountRegenerated = VanillaAmount + (Stat.REGENRATION * Setting.HUNGER_FULL_MODIFIER)`
+    * Where Stat.REGENERATION is the Stat Level and Setting.HUNGER_FULL_MODIFIER is the config option "regeneration.hunger-full-modifier" (Default value 0.025)
+  * If player hunger is greater than 14 but not full:
+    * `AmountRegenerated = VanillaAmount + (Stat.REGENRATION * Setting.HUNGER_ALMOST_FULL_MODIFIER)`
+    * Where Stat.REGENERATION is the Stat Level and Setting.HUNGER_ALMOST_FULL_MODIFIER is the config option "regeneration.hunger-almost-full-modifier" (Default value 0.025)
+* **Custom**
+  * Used when "regeneration.custom-regen-mechanics" is set to true
+  * Non-saturated regen:
+    * Applied every Setting.HUNGER_DELAY ticks ("regeneration.custom-regen-options.hunger-delay", Default 60)
+    * If player hunger is full (20):
+      * `AmountRegenerated = Setting.BASE_REGEN + (Stat.REGENERATION * Setting.HUNGER_FULL_MODIFIER`
+      * Where Setting.BASE_REGEN is config option "regeneration.base-regen" (Default value 1)
+    * If player hunger is greater than 14 but not full:
+      * `AmountRegenerated = Setting.BASE_REGEN + (Stat.REGENERATION * Setting.HUNGER_ALMOST_FULL_MODIFIER`
+  * Saturated regen:
+    * Applied every Setting.SATURATED_DELAY ticks ("regeneration.custom-regen-options.hunger-delay", Default 20)
+    * `AmountRegenerated = Setting.BASE_REGEN + (Stat.REGENERATION * Setting.SATURATED_MODIFIER`
+    * Where Setting.SATURATED_MODIFIER is config option "regeneration.saturated-modifier" (Default value 0.05)
+  * Changes to Setting.SATURATED_DELAY and Setting.HUNGER_DELAY will only take effect on server restart
