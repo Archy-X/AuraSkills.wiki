@@ -61,3 +61,22 @@ Regeneration increases natural regeneration rate
     * `AmountRegenerated = Setting.BASE_REGEN + (Stat.REGENERATION * Setting.SATURATED_MODIFIER`
     * Where Setting.SATURATED_MODIFIER is config option "regeneration.saturated-modifier" (Default value 0.05)
   * Changes to Setting.SATURATED_DELAY and Setting.HUNGER_DELAY will only take effect on server restart
+
+## **Luck**
+Increase Luck effect and chance for double drops
+* Modifies Attribute.GENERIC_LUCK
+* `Luck = Stat.LUCK * Setting.LUCK_MODIFIER`
+* Setting.LUCK_MODIFIER is config option "luck.modifier" (Default value 0.1)
+* Applied on PlayerJoinEvent, luck stat changes, and config reloads
+* Chance to give double drops when breaking certain blocks
+  * Includes stone, cobblestone, sand, dirt, gravel, grass_block, andesite, diorite, and granite
+  * `% Chance = Stat.LUCK * Setting.DOUBLE_DROP_MODIFIER * 100`
+  * Setting.DOUBLE_DROP_MODIFIER is config option "luck.double-drop-modifier" (Default value 0.005)
+  * Maxes out at a chance of Setting.DOUBLE_DROP_PERCENT_MAX ("luck.double-drop-percent-max", default value 100)
+
+## **Wisdom**
+Increases experience gained from any source and decreases anvil costs
+* `ExperienceGained = InitialExperience * (1 + (Stat.WISDOM * Setting.EXPERIENCE_MODIFIER))`
+* Setting.EXPERIENCE_MODIFIER is config option "wisdom.experience-modifier" (Default value 0.01)
+* `AnvilCost = InitialCost - (Stat.WISDOM * Setting.ANVIL_COST_MODIFIER)`
+* Setting.ANVIL_COST_MODIFIER is config option "wisdom.anvil-cost-modifier" (Default value 0.25)
