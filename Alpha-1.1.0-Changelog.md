@@ -1,4 +1,3 @@
-# Alpha 1.1.0 Changelog
 ## New Features:
 - Skill Abilities (Part 1):
   - New Abilities:
