@@ -3,7 +3,7 @@ There are 6 different stats that are upgraded through skills:
 
 ## **Health**
 Health increases the max HP of the player.
-* Modifies Attribute.GENERIC_MAX_HEALTH
+* Adds a AttributeModifier to Attribute.GENERIC_MAX_HEATLH
 * Applied on PlayerJoinEvent, health stat changes, and config reloads
 * How Health is calculated based on stat level:
   * `Attribute.GENERIC_MAX_HEALTH = 20.0 + (Stat.HEALTH * Setting.HEALTH_MODIFIER)`
@@ -26,11 +26,10 @@ Strength increases the damage a player does in attacks
 
 ## **Toughness**
 Toughness decreases the damage dealt by enemy attacks
-* Modifies Attribute.GENERIC_ARMOR
-* Applied on PlayerJoinEvent, stat changes, and config reloads
+* Toughness is applied on EntityDamageEvent
 * How Toughness is calculated:
-  * `Attribute.GENERIC_ARMOR = Stat.TOUGHNESS * Setting.TOUGHNESS_MODIFIER`
-  * Where Stat.Toughness is the Toughness Stat Level visible with /stats and Setting.Toughness_MODIFIER is the config option "toughness.modifier" (Default value 0.1)
+  * `Damage = OriginalDamage * (1 - (-1 * (1.01)^(-1 * Stat.TOUGHNESS * Setting.TOUGHNESS_MODIFIER) + 1)`
+  * Where Stat.Toughness is the Toughness Stat Level visible with /stats and Setting.Toughness_MODIFIER is the config option "toughness.new-modifier" (Default value 1)
 
 ## **Regeneration**
 Regeneration increases natural regeneration rate
