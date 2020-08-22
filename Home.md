@@ -4,4 +4,4 @@ Welcome to the AureliumSkills wiki!
 
 [**Placeholders**](https://github.com/Archy-X/AureliumSkills/wiki/Placeholders)
 
-[**Commands**] (https://github.com/Archy-X/AureliumSkills/wiki/Commands)
+[**Commands**](https://github.com/Archy-X/AureliumSkills/wiki/Commands)
