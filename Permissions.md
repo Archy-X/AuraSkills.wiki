@@ -1,5 +1,5 @@
 * aureliumskills.*:
- * description: Gives access to most Aurelium Skills commands
+  * description: Gives access to most Aurelium Skills commands
 * aureliumskills.skill.setlevel:
 * * default: op
 * aureliumskills.ability.setlevel:
