@@ -1,84 +1,84 @@
 * aureliumskills.*:
-** description: Gives access to most Aurelium Skills commands
+* * description: Gives access to most Aurelium Skills commands
 * aureliumskills.skill.setlevel:
-** default: op
+* * default: op
 * aureliumskills.ability.setlevel:
-** default: op
+* * default: op
 * aureliumskills.reload:
-** default: op
+* * default: op
 * aureliumskills.lang:
-** default: op
+* * default: op
 * aureliumskills.xp.add:
-** default: op
+* * default: op
 * aureliumskills.xp.set:
-** default: op
+* * default: op
 * aureliumskills.xp.remove:
-** default: op
+* * default: op
 * aureliumskills.top:
-** default: true
+* * default: true
 * aureliumskills.skill.reset:
-** default: op
+* * default: op
 * aureliumskills.modifier.add:
-** default: op
+* * default: op
 * aureliumskills.modifier.remove:
-** default: op
+* * default: op
 * aureliumskills.modifier.list:
-** default: op
+* * default: op
 * aureliumskills.modifier.removeall:
-** default: op
+* * default: op
 * aureliumskills.item.modifier.add:
-** default: op
+* * default: op
 * aureliumskills.item.modifier.remove:
-** default: op
+* * default: op
 * aureliumskills.item.modifier.list:
-** default: op
+* * default: op
 * aureliumskills.item.modifier.removeall:
-** default: op
+* * default: op
 * aureliumskills.armor.modifier.add:
-** default: op
+* * default: op
 * aureliumskills.armor.modifier.remove:
-** default: op
+* * default: op
 * aureliumskills.armor.modifier.list:
-** default: op
+* * default: op
 * aureliumskills.armor.modifier.removeall:
-** default: op
+* * default: op
 * aureliumskills.multipliercommand:
-** default: op
+* * default: op
 * aureliumskills.multiplier:
-** default: false
+* * default: false
 * aureliumskills.help:
-** default: true
+* * default: true
 * aureliumskills.skills:
-** default: true
+* * default: true
 * aureliumskills.stats:
-** default: true
+* * default: true
 * aureliumskills.farming:
-** default: true
+* * default: true
 * aureliumskills.foraging:
-** default: true
+* * default: true
 * aureliumskills.mining:
-** default: true
+* * default: true
 * aureliumskills.fishing:
-** default: true
+* * default: true
 * aureliumskills.excavation:
-** default: true
+* * default: true
 * aureliumskills.archery:
-** default: true
+* * default: true
 * aureliumskills.defense:
-** default: true
+* * default: true
 * aureliumskills.fighting:
-** default: true
+* * default: true
 * aureliumskills.endurance:
-** default: true
+* * default: true
 * aureliumskills.agility:
-** default: true
+* * default: true
 * aureliumskills.alchemy:
-** default: true
+* * default: true
 * aureliumskills.enchanting:
-** default: true
+* * default: true
 * aureliumskills.sorcery:
-** default: true
+* * default: true
 * aureliumskills.healing:
-** default: true
+* * default: true
 * aureliumskills.forging:
-** default: true
+* * default: true
