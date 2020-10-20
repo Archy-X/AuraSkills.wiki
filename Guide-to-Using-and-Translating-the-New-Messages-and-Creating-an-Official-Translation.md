@@ -18,7 +18,7 @@ This guide is for using and translating the new messages system for versions Alp
 * Do NOT remove newlines (\n) in the "menus" section unless your menus.yml format requires it!
 * You don't have to translate ACF messages, many languages are available [here](https://github.com/aikar/commands/tree/master/languages). If you are doing an official translation, leave these blank unless the language does not exist in that link!
 * **DO NOT TOUCH the file_version field!**
-* **When naming your file, it must be in the format messages_<language>.yml** <language> must be a valid two-letter Java Locale code.
+* **When naming your file, it must be in the format messages_[language].yml** [language] must be a valid two-letter Java Locale code.
 * **You must define all the languages you want to use in config.yml** under the "languages" list. This is a list of the two-letter Locale codes that match your file name.
 * To change the default language, change the "default-language" in config.yml
 
