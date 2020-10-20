@@ -33,7 +33,7 @@ This guide is for using and translating the new messages system for versions Alp
 * Unit placeholders can be used everywhere and are changed in the "units" section. To use units in messages, use "{mana_unit}", "{hp_unit}", "{xp_unit}", etc.
 * {value} placeholders do not include % symbols.
 * If you are creating a new translation, use the template [here](https://github.com/Archy-X/AureliumSkills/blob/master/src/main/resources/messages_template.yml). 
-* Be sure to reference messages_en.yml for the placeholders and format
+* Be sure to reference [messages_en.yml](https://github.com/Archy-X/AureliumSkills/blob/master/src/main/resources/messages_en.yml) for the placeholders and format
 
 ## Guide to Creating an Offical Translation
 
