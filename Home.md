@@ -5,3 +5,5 @@ Welcome to the AureliumSkills wiki!
 [**Placeholders**](https://github.com/Archy-X/AureliumSkills/wiki/Placeholders)
 
 [**Commands**](https://github.com/Archy-X/AureliumSkills/wiki/Commands)
+
+[**Guide to Using New Messages and Offical Translation Info**](https://github.com/Archy-X/AureliumSkills/wiki/Guide-to-Using-and-Translating-the-New-Messages-and-Creating-an-Official-Translation)
