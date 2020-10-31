@@ -15,6 +15,14 @@ Current Version: `Alpha 1.5.0`
   * [Economy](#economy)
   * [Modifiers](#modifiers)
   * [Critical](#critical)
+* [**Skill Options**](#skill-options)
+* [**Stat Options**](#stat-options)
+  * [Health](#health)
+  * [Strength](#strength)
+  * [Toughness](#toughness)
+  * [Regeneration](#regeneration)
+  * [Luck](#luck)
+  * [Wisdom](#wisdom)
 
 ## General
 `data-save-period` - How often data should be saved, in ticks
@@ -87,7 +95,7 @@ Current Version: `Alpha 1.5.0`
 
 `blocked-worlds` - Players in worlds on this list will not be able to gain xp naturally in any skill.
 
-`blocked-regions` - Players in regions on this list will not be able to gain xp naturally in any skill.
+`blocked-regions` - Players in regions on this list will not be able to gain xp naturally in any skill (requires 1.13+).
 
 `disabled-worlds` - Most of the plugin's gameplay functionality will be disabled in worlds on this list, including but not limited to stats, abilities, gaining xp, and the action bar (commands and menus will still be available)
 
@@ -125,3 +133,52 @@ Current Version: `Alpha 1.5.0`
 `critical:`
 * `base-multiplier` - The base damage multiplier for critical hits
 * `enabled` - Options in this category control whether that item type should be able to deal critical hits. (`hand` is for empty fist, `other` is for holding any other item not on the list)
+
+## Skill Options
+`<skill>:`
+* `enabled` - Whether this skill should be enabled
+* `max-level` - The max level obtainable naturally for this skill
+* `check-cancelled` - An option on some skills that controls whether block break events should be checked for cancellation (only disable if there are plugin compatibility issues)
+* `max` - Defense option for the maximum amount of xp that can be gained at once
+* `min` - Defense option for the minimum amount of xp/damage required to gain any xp
+* `xp-gain-period` - Endurance option for how often endurance xp should be gained, in ticks
+* `types:` - A list of sources of xp of that skill, change how much base xp should be given for each source
+
+## Stat Options
+#### Health
+`health:`
+* `modifier` - How much vanilla hp should be given for every Health level (2 = 1 vanilla heart). By default it is 0.5, which means players will gain half of half a heart (0.25 of a heart) for every Health level. This is not affected by `hp-indicator-scaling`.
+* `health-scaling` - If enabled, hearts are scaled at high enough hps (purely visual), maxing out at 20 hearts. (This option is to prevent hearts taking up a large portion of the screen, however this means that 1 heart at low hps will not be worth the same as 1 heart at high hps)
+* `hp-indicator-scaling` - How much vanilla hp should be multiplied by for display on the action bar and menus (Does not affect actual health, purely visual)
+#### Strength
+`strength:`
+* `modifier` - How much vanilla damage should be added for every Strength level (2 = 1 vanilla heart of damage). By default it is 0.05, which means that every 20 Strength levels, players will do half a heart more damage.
+* `hand-damage` - Whether strength should work on fists and items that aren't tools or weapons)
+* `bow-damage` - Whether strength should apply for bows
+* `display-damage-with-health-scaling` - Whether the Strength descriptors in the stats menu should display damage with `health.hp-indicator-scaling`
+#### Toughness
+`toughness:`
+* `new-modifier` - Controls the power of the Toughness stat in reducing damage (See [this](https://github.com/Archy-X/AureliumSkills/wiki/Stats-Information-and-Calculations) for more info)
+#### Regeneration
+`regeneration:`
+* `custom-regen-mechanics` - Whether custom regeneration mechanics should be enabled (allows the control of regen delays but doesn't feel as vanilla)
+* `base-regen` - The base amount of vanilla health regenerated when Regeneration is 0
+* `saturated-modifier` - How much addition health should be regenerated per Regeneration level when the player has saturation
+* `hunger-full-modifier` - How much additional health should be regenerated per Regeneration level when the player is at full hunger but does not have saturation
+* `hunger-almost-full-modifier` - How much additional health should be regenerated per Regeneration level when the player is above 14 hunger points but below 20
+* `custom-regen-options:`
+  * `saturated-delay` - How fast health should regenerate when the player has saturation, in ticks, if `custom-regen-mechanics` are enabled
+  * `hunger-delay` - How fast health should regenerate when the player does not have saturation, in ticks, if `custom-regen-mechanics` are enabled
+* `mana-modifier` - How much additional mana should be regenerated per second per Wisdom level
+* `base-mana-regen` - The base amount of mana regenerated when Regeneration is 0
+#### Luck
+`luck:`
+* `modifier` - How much luck attribute should be given per Luck level
+* `double-drop-enabled` - Whether the luck double drop functionality is enabled
+* `double-drop-modifier` - The chance modifier for double drop per Luck level
+* `double-drop-percent-max` - The maximum percent chance for double drops
+#### Wisdom
+`wisdom:`
+* `anvil-cost-modifier` - The anvil XP cost reduced per Wisdom level
+* `experience-modifier` - The increase in vanilla experience gain per Wisdom level
+* `allow-over-max-mana` - Whether mana should stay when the Wisdom stat decreases so that the max mana goes below the current mana
