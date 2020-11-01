@@ -1,16 +1,64 @@
 # Commands
-Syntax: [this] indicates a required argument, <this> is an optional argument. Permissions required for a command are in (parenthesis), see Permissions page for more details about permissions.
+Syntax: `[this]` indicates a required argument, `(this)` is an optional argument. See [Permissions](https://github.com/Archy-X/AureliumSkills/wiki/Permissions) for more details about permissions.
 ## Skill Commands 
-Aliases: /sk, /skills, /skill
-* **/sk** - Opens the skill menu
-* **/sk top <skill>** - Shows the top 10 players in Skill level for all skills or a specific skill if it is specified (aureliumskills.top)
-* **/sk xp add [player]** [skill] [amount] - Gives Skill XP to a player in a certain Skill (aureliumskills.xp.add)
-* **/sk lang [language]** - Changes the language seen in menus and messages for all players, but does not modify the default language set in the config (aureliumskills.lang)
-* **/sk reload** - Reloads configuration files, including config.yml, messages.yml, and loot.yml (aureliumskills.reload)
-* **/sk skill setlevel [player] [skills] [level]** - Sets a certain Skill to a certain level for a certain player (aureliumskils.skill.setlevel)
-* **/sk skill setall [player] [level]** - Sets all skills to a certain level for a certain player (aureliumskills.skill.setlevel)
-* **/sk skill reset [player] <skill>** - Sets all skills or a certain skill if specified to level 1 for a certain player (aureliumskills.skill.reset)
+Aliases: `/sk`, `/skills`, `/skill`
+
+`/sk` - Opens the skill menu
+#### XP Commands
+`/sk xp add [player] [skill] [amount]` - Gives Skill XP to a player in a certain skill
+
+`/sk xp set [player] [skill] [amount]` - Sets a player's skill XP for a certain skill to an amount
+
+`/sk xp remove [player] [skill] [amount]` - Removes skill XP from a player in a certain skill
+#### Leaderboard Commands
+`/sk top (page)` or `/sk top [skill] (page)` - Shows the top players in a skill (Alias: `/skilltop`)
+
+`/sk rank` - Shows your skill rankings (Alias: `/skillrank`)
+#### Skill Commands
+`/sk skill setlevel [player] [skill] [level]` - Sets a specific skill to a level for a player
+
+`/sk skill setall [player] [level]` - Sets all of a player's skills to a level
+
+`/sk skill reset [player] (skill)` - Resets all skills or a specific skill to level 1 for a player
+#### Modifier Commands
+`/sk modifier add [player] [stat] [name] [value] (silent)` - Adds a stat modifier to a player
+
+`/sk modifier remove [player] [name] (silent)` - Removes a specific stat modifier from a player
+
+`/sk modifier list (player) (stat)` - Lists all or a specific stat's modifiers for a player
+
+`/sk modifier removeall (player) (stat) (silent)` - Removes all stat modifiers from a player
+
+`/sk item modifier add [stat] [value] (lore)` - Adds an item stat modifier to the item held, along with lore by default
+
+`/sk item modifier remove [stat] (lore)` - Removes an item stat modifier from the item held, and the lore associated with it by default
+
+`/sk item modifier list` - Lists all item stat modifiers on the item held
+
+`/sk item modifier removeall` - Removes all item stat modifiers from the item held
+
+`/sk armor modifier add [stat] [value] (lore)` - Adds an armor stat modifier to the item held, along with lore by default
+
+`/sk armor modifier remove [stat] (lore)` - Removes an armor stat modifier from the item held, and the lore associated with it by default
+
+`/sk armor modifier list` - Lists all item armor modifiers on the item held
+
+`/sk armor modifier removeall` - Removes all armor stat modifiers from the item held
+#### Miscellaneous Commands
+`/sk lang [language]` - Changes your player language
+
+`/sk multiplier (player)` - Shows a player's current XP multiplier based on their permissions
+
+`/sk abtoggle` - Toggles your own action bar
+
+`/sk help` - Shows help page
+#### Admin Commands
+`/sk save` - Saves skill data
+
+`/sk updateleaderboards` - Updates and sorts the leaderboards
+
+`/sk reload` - Reloads the config, messages, menus, loot tables, action bars, boss bars, and health and lucks stats.
 ## Stats Commands
-* **/stats** - Opens the stats menu
+`/stats` - Opens the stats menu
 ## Skill Name Commands
-* **/[skill]** - Opens the level progression menu directly for a specific skill, can be enabled/disabled in config (ex: /farming, /archery, /healing)
+`/[skill]` - Opens the level progression menu directly for a specific skill, can be enabled/disabled in config (ex: /farming, /archery, /healing)
