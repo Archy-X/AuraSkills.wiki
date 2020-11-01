@@ -16,6 +16,7 @@
   * default: true
 * aureliumskills.skill.reset:
   * default: op
+## Modifier Permissions
 * aureliumskills.modifier.add:
   * default: op
 * aureliumskills.modifier.remove:
@@ -58,6 +59,7 @@
   * default: op
 * aureliumskills.rank:
   * default: true
+## Skill Permissions
 * aureliumskills.farming:
   * default: true
 * aureliumskills.foraging:
