@@ -2,12 +2,10 @@
   * description: Gives access to most Aurelium Skills commands
 * aureliumskills.skill.setlevel:
   * default: op
-* aureliumskills.ability.setlevel:
-  * default: op
 * aureliumskills.reload:
   * default: op
 * aureliumskills.lang:
-  * default: op
+  * default: true
 * aureliumskills.xp.add:
   * default: op
 * aureliumskills.xp.set:
@@ -51,6 +49,14 @@
 * aureliumskills.skills:
   * default: true
 * aureliumskills.stats:
+  * default: true
+* aureliumskills.abtoggle:
+  * default: true
+* aureliumskills.updateleaderboards:
+  * default: op
+* aureliumskills.save:
+  * default: op
+* aureliumskills.rank:
   * default: true
 * aureliumskills.farming:
   * default: true
