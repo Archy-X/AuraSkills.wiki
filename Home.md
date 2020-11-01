@@ -7,7 +7,11 @@ Welcome to the AureliumSkills wiki! Here you will find documentation on how to s
 ## Gameplay
 [**Stats Information and Calculations**](https://github.com/Archy-X/AureliumSkills/wiki/Stats-Information-and-Calculations)
 ## Usage
+[**Commands**](https://github.com/Archy-X/AureliumSkills/wiki/Commands)
+
+[**Permissions**](https://github.com/Archy-X/AureliumSkills/wiki/Permissions)
+
 [**Placeholders**](https://github.com/Archy-X/AureliumSkills/wiki/Placeholders)
 
-[**Commands**](https://github.com/Archy-X/AureliumSkills/wiki/Commands)
+
 
