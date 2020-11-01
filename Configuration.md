@@ -164,6 +164,8 @@ Current Version: `Alpha 1.5.0`
 * `modifier` - How much vanilla hp should be given for every Health level (2 = 1 vanilla heart). By default it is 0.5, which means players will gain half of half a heart (0.25 of a heart) for every Health level. This is not affected by `hp-indicator-scaling`.
 * `health-scaling` - If enabled, hearts are scaled at high enough hps (purely visual), maxing out at 20 hearts. (This option is to prevent hearts taking up a large portion of the screen, however this means that 1 heart at low hps will not be worth the same as 1 heart at high hps)
 * `hp-indicator-scaling` - How much vanilla hp should be multiplied by for display on the action bar and menus (Does not affect actual health, purely visual)
+* `update-delay` - How many ticks the plugin should wait before updating health on world switches (keep at 0 unless you are having plugin compatibility issues)
+* `force-base-health` - If enabled, base health will be forced to 20 every time health updates (only enable if you are having plugin compatibility issues)
 #### Strength
 `strength:`
 * `modifier` - How much vanilla damage should be added for every Strength level (2 = 1 vanilla heart of damage). By default it is 0.05, which means that every 20 Strength levels, players will do half a heart more damage.
