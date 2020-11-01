@@ -8,6 +8,7 @@ Current Version: `Alpha 1.5.0`
   * [MySQL](#mysql)
   * [Languages](#languages)
   * [Action Bar](#action-bar)
+  * [Boss Bar](#boss-bar)
   * [Damage Holograms](#damage-holograms)
   * [Leaderboards](#leaderboards)
 * [**Gameplay**](#gameplay)
@@ -49,7 +50,20 @@ Current Version: `Alpha 1.5.0`
 * `xp` - Controls the action bar for gaining xp (not maxed)
 * `maxed` - Controls the action bar when xp is gained in a maxed skill
 * `update-period` - How often the action bar should update, in ticks (Increase this value if action bar is causing lag)
+* `round-xp` - If enabled, current xp will be rounded to an integer.
 * `placeholder-api` - Whether PlaceholderAPI placeholders should be replaced in the action bar, given that you have PlaceholderAPI
+
+#### Boss Bar
+`boss-bar:`
+* `enabled` - Whether boss bars should be enabled for xp gains
+* `mode` - Can be either `single` or `multi`. `multi` means multiple boss bars will display if gaining XP from different types of skills, `single` is only one at a time.
+* `stay-time` - How long the boss bar should stay up after not gaining xp, in ticks
+* `update-every` - Controls how often the boss bar should update when gaining xp consecutively, increase if having lag issues
+* `round-xp` - If enabled, the current xp will be rounded to an integer.
+* `format` - THe format list allows you to change the boss bar color and style for each skill:
+  * Format: '<SKILL> <COLOR> <STYLE>'
+  * Available colors are BLUE, GREEN, PINK, PURPLE, WHITE, RED, and YELLOW
+  * Available styles are SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, and SEGMENTED_20
 
 `base-mana` - The base amount of mana players should have at 0 Wisdom
 
