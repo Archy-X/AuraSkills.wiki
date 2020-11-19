@@ -14,7 +14,7 @@ Current Version: `Alpha 1.5.0`
 * [**Gameplay**](#gameplay)
   * [Worlds and Regions](#worlds-and-regions)
   * [Economy](#economy)
-  * [Modifiers](#modifiers)
+  * [Modifiers](#modifier)
   * [Critical](#critical)
 * [**Skill Options**](#skill-options)
 * [**Stat Options**](#stat-options)
