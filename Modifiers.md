@@ -1,7 +1,7 @@
 # Modifiers
 Modifiers are temporary Stat buffs or changes on a player. They come in 3 different types and are interacted with primarily using commands.
 ## Regular Modifiers
-Regular modifiers are the simplest type of modifier. You add and remove them using commands. Each modifier has 3 properties, a `name`, `stat, and value. 
+Regular modifiers are the simplest type of modifier. You add and remove them using commands. Each modifier has 3 properties, a `name`, `stat`, and `value`. 
 
 The `name` is used to identify the modifier. You **cannot** have more than one modifier with the same name on a single player. 
 
