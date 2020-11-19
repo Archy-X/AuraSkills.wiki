@@ -4,6 +4,8 @@ Welcome to the AureliumSkills wiki! Here you will find documentation on how to s
 [**Configuration Guide**](https://github.com/Archy-X/AureliumSkills/wiki/Configuration)
 
 [**Messages Guide**](https://github.com/Archy-X/AureliumSkills/wiki/Messages-Guide)
+
+[**Loot Tables**](https://github.com/Archy-X/AureliumSkills/wiki/Loot-Tables)
 ## Gameplay
 [**Stats Information and Calculations**](https://github.com/Archy-X/AureliumSkills/wiki/Stats-Information-and-Calculations)
 ## Usage
