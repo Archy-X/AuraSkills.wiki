@@ -18,7 +18,7 @@ The commands used to interact with them are:
 Regular modifiers are temporary and are NOT saved between restarts. However, a modifier will not be removed after a certain time unless it is explicitly removed.
 
 ## Item Modifiers
-Item modifiers are like regular modifiers but stored on items. The modifier will only be applied when the player is **holding** the item. The commands will by default apply lore displaying the modifier's stat and value. The item modifier itself is independent of lore and is stored as custom NBT data. Therefore, you can modify lore however you want and it will still work. You can add multiple modifiers, but you can only have 1 modifier of each stat type.
+Item modifiers are like regular modifiers but stored on items. The modifier will only be applied when the player is **holding** the item. The commands will by default apply lore displaying the modifier's stat and value. The item modifier itself is independent of lore and is stored as custom NBT data. Therefore, you can modify lore however you want and it will still work. You can add multiple modifiers, but you can only have 1 modifier of each stat type. Item modifiers **will** persist between restarts.
 
 The commands used to interact with them are:
 * `/sk item modifier add [stat] [value] (lore)` - Adds an item stat modifier to the item held, along with lore by default
