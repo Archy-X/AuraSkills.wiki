@@ -32,4 +32,5 @@ After the material name in an entry, items support arguments for customizing the
 * `enchantments` - Add enchantments to the item using this option. Each enchantment is formatted `[enchant]:[level]`. Multiple enchants are separated by `|`. Generally, any common enchantment name (Vanilla or Bukkit names) will work but use upper case. Example of a single enchantment: `enchantments:PROTECTION:4`. Example of multiple enchantments: `enchantments:PROTECTION:4|SHARPNESS:5|FIRE_ASPECT:2`.
 
 Here is an example of a full entry with many arguments:
+
 `- 1 1 DIAMOND_SWORD name:&cFire_Sword lore:&7Powerful_weapon|_|&9RARE enchantments:SHARPNESS:5|FIRE_ASPECT:2|LOOTING:3`
