@@ -23,10 +23,10 @@ If you are on **version 1.12**, material names may be different than vanilla, se
 ### Advanced Format
 After the material name in an entry, items support arguments for customizing the item and adding special data. Each argument is separated by a space, thus you cannot have spaces within an argument. Color codes using `&` are supported. Current arguments are limited but consist of the following:
 
-`name` - This modifies the display name of the item seen in game. Use underscores to replace spaces. Ex: `name:&cFire_Sword`
+* `name` - This modifies the display name of the item seen in game. Use underscores to replace spaces. Ex: `name:&cFire_Sword`
 
-`lore` - This adds lore (extra text under the name) to the item. Each line of lore is separated by `|`. Use underscores to replace spaces. Ex: `lore:line_1|line_2|line_3`
+* `lore` - This adds lore (extra text under the name) to the item. Each line of lore is separated by `|`. Use underscores to replace spaces. Ex: `lore:line_1|line_2|line_3`
 
-`glow` - This option will make the item have an enchantment glint without the item having any visible enchants. (Adds Protection 1 but is invisible)
+* `glow` - This option will make the item have an enchantment glint without the item having any visible enchants. (Adds Protection 1 but is invisible). Usage: `glow:true`
 
-`enchantments` - Add enchantments to the item using this option. Each enchantment is formatted `[enchant]:[level]`. Multiple enchants are separated by `|`. Generally, any common enchantment name (Vanilla or Bukkit names) will work but use upper case. Example of a single enchantment: `enchantments:PROTECTION:4`. Example of multiple enchantments: `enchantments:PROTECTION:4|SHARPNESS:5|FIRE_ASPECT:2`.
+* `enchantments` - Add enchantments to the item using this option. Each enchantment is formatted `[enchant]:[level]`. Multiple enchants are separated by `|`. Generally, any common enchantment name (Vanilla or Bukkit names) will work but use upper case. Example of a single enchantment: `enchantments:PROTECTION:4`. Example of multiple enchantments: `enchantments:PROTECTION:4|SHARPNESS:5|FIRE_ASPECT:2`.
