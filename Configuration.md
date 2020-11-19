@@ -1,7 +1,7 @@
 # Aurelium Skills Configuration
 This is a complete guide to the `config.yml` file found in the `plugins/AureliumSkills` folder.
 
-Current Version: `Alpha 1.5.0`
+Current Version: `Alpha 1.5.1`
 
 ## Table of Contents
 * [**General**](#general)
@@ -40,6 +40,8 @@ Current Version: `Alpha 1.5.0`
 
 #### Languages
 `default-language` - The default language for players; must have a file that matches (ex: `messages_en.yml` for `en`)
+
+`try-detect-client-language` - If set to `true`, the plugin will try to use the client's language, if available and valid. This is only for players who have not set a language using commands, or if their language was reset after a server restart. If the client language is not a valid plugin language, it will use the `default-language`. If set to `false`, all unset players will use the `default-language`.
 
 `languages` - A list of languages players can switch to using ``/skills lang <language>``; must also have a file that matches. Custom language files are defined here.
 
