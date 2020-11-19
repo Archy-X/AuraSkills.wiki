@@ -1,11 +1,11 @@
 Welcome to the AureliumSkills wiki! Here you will find documentation on how to set up, configure, and use the plugin.
 
 ## Configuration
-[**Configuration Guide**](https://github.com/Archy-X/AureliumSkills/wiki/Configuration)
+[**Configuration Guide**](https://github.com/Archy-X/AureliumSkills/wiki/Configuration) - Guide to using `config.yml`
 
-[**Messages Guide**](https://github.com/Archy-X/AureliumSkills/wiki/Messages-Guide)
+[**Messages Guide**](https://github.com/Archy-X/AureliumSkills/wiki/Messages-Guide) - Guide to using `messages_[language].yml`
 
-[**Loot Tables**](https://github.com/Archy-X/AureliumSkills/wiki/Loot-Tables)
+[**Loot Tables**](https://github.com/Archy-X/AureliumSkills/wiki/Loot-Tables) - Guide to using `loot.yml`
 ## Gameplay
 [**Stats Information and Calculations**](https://github.com/Archy-X/AureliumSkills/wiki/Stats-Information-and-Calculations)
 ## Usage
