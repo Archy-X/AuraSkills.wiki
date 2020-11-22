@@ -62,7 +62,7 @@ Current Version: `Alpha 1.5.1`
 * `stay-time` - How long the boss bar should stay up after not gaining xp, in ticks
 * `update-every` - Controls how often the boss bar should update when gaining xp consecutively, increase if having lag issues
 * `round-xp` - If enabled, the current xp will be rounded to an integer.
-* `format` - THe format list allows you to change the boss bar color and style for each skill:
+* `format` - The format list allows you to change the boss bar color and style for each skill:
   * Format: '[SKILL] [COLOR] [STYLE]'
   * Available colors are BLUE, GREEN, PINK, PURPLE, WHITE, RED, and YELLOW
   * Available styles are SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, and SEGMENTED_20
