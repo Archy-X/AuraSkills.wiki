@@ -10,6 +10,8 @@ Welcome to the AureliumSkills wiki! Here you will find documentation on how to s
 [**Stats Information and Calculations**](https://github.com/Archy-X/AureliumSkills/wiki/Stats-Information-and-Calculations)
 
 [**Stat Modifiers**](https://github.com/Archy-X/AureliumSkills/wiki/Modifiers)
+
+[**Mana Abilities**](https://github.com/Archy-X/AureliumSkills/wiki/Mana-Abilities)
 ## Usage
 [**Commands**](https://github.com/Archy-X/AureliumSkills/wiki/Commands)
 
