@@ -1,0 +1,16 @@
+# Mana Abilities
+### What are mana abilities?
+Mana Abilities are a special type of ability that costs mana to use and are active, meaning they require the player to activate or use. Currently, this is the primary use of mana. All Mana Abilities are unlocked at level 7 of that skill and increase in level every 7 levels. Level increases can change duration/power, cooldown, and mana cost. (These are all configurable in config.yml)
+### How do players see Mana Abilities?
+Mana Abilities are not visible in the main skills menu until the player unlocks it at level 7. After unlocking it, hovering over the skill item will show the mana ability name, level, duration/power, cooldown, and mana cost. Players can see mana abilities they haven't unlocked yet in the level progression menu at levels of a multiple of 7. Those items will display a description of the mana ability and the duration/power of it at that particular level.
+### List of mana abilities
+Replenish (Farming) - Replants crops automatically for a certain duration. Right-click with a hoe and break a crop to activate. Works with wheat, carrots, potatoes, nether wart, and beetroot.
+
+Treecapitator (Foraging) - Breaks entire trees instantly for a certain duration. Right-click with an axe and break a log to activate. Works best with oak, birch, and spruce trees (One block wide). The algorithm is not final and will be improved later on to work perfectly with all tree types.
+
+Speed Mine (Mining) - Gives Haste 10 for a certain duration. Right-click with a pickaxe and break stone or an ore to activate.
+### How do I disable mana?
+Mana can be essentially disabled through a few steps:
+1. Set all the `mana-cost` and `mana-cost-per-level` to `0` in `config.yml` under the `mana-abilities` section. This is the only thing required to functionality disable mana.
+2. Remove mana from the action bar by editing the messages under `action_bar` in the messages files. You may want to consider disabling the action bar entirely in `config.yml` under `action-bar`.
+2. Rename messages to remove mentions of mana. For example, Mana Ability could be renamed to Active Ability or similar. Most of the messages that mention mana are in the `menus` section of the messages files. You would also want to remove mentions of mana cost and rename level up messages in the `leveler` section.
