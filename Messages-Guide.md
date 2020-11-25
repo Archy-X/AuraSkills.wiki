@@ -49,5 +49,5 @@ This is a guide to creating an official translation to be added to the plugin pu
 9. Add newlines (\n) in ability, skill, and stat descriptions when you think it is too long. Use your best judgment and test (if possible). I will change newlines if necessary.
 10. Use the most up to date file found in github
 11. Don't translate a language if the translation already exists; add to the existing file if it needs to be updated
-12. Keep formats as much as possible, such as punctuation, colors, caps, etc.
+12. Keep formats as much as possible, such as punctuation, colors, caps, etc. You may need to move around color codes to get the contexts/parameters to match.
 13. The file must be named in the correct format with the correct language code (If it's wrong it's not a big deal I can fix it myself)
