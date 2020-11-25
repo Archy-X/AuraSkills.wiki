@@ -16,7 +16,6 @@ This guide is for using and translating the new messages system for versions Alp
 
 * **Do NOT change any messages placeholders!** Placeholders are text wrapped in { and } (Ex: {placeholder})
 * Do NOT remove newlines (\n) in the "menus" section unless your menus.yml format requires it!
-* You don't have to translate ACF messages, many languages are available [here](https://github.com/aikar/commands/tree/master/languages). If you are doing an official translation, leave these blank unless the language does not exist in that link!
 * **DO NOT TOUCH the file_version field!**
 * **When naming your file, it must be in the format messages_[language].yml** [language] must be a valid two-letter Java Locale code.
 * **You must define all the languages you want to use in config.yml** under the "languages" list. This is a list of the two-letter Locale codes that match your file name.
@@ -45,7 +44,6 @@ This is a guide to creating an official translation to be added to the plugin pu
 3. Do not remove any placeholders that are in the default messages
 4. Try to keep translations as accurate as possible. Translations should not affect the meaning of descriptions and names
 5. Do not change stat symbols or colors
-6. Do not translate ACF messages if the translation already exists [here](https://github.com/aikar/commands/tree/master/languages). Just leave it blank and I will fill them in for you.
 7. Do not remove any entries in the file; all entries in the default messages must exist in your translation.
 8. Do not change action bar, level up title, or level up formats
 9. Add newlines (\n) in ability, skill, and stat descriptions when you think it is too long. Use your best judgment and test (if possible). I will change newlines if necessary.
