@@ -1,6 +1,8 @@
 # Mana Abilities
 ### What are mana abilities?
 Mana Abilities are a special type of ability that costs mana to use and are active, meaning they require the player to activate or use. Currently, this is the primary use of mana. All Mana Abilities are unlocked at level 7 of that skill and increase in level every 7 levels. Level increases can change duration/power, cooldown, and mana cost. (These are all configurable in config.yml)
+
+Using Mana Abilities will give Sorcery XP.
 ### How do players see Mana Abilities?
 Mana Abilities are not visible in the main skills menu until the player unlocks it at level 7. After unlocking it, hovering over the skill item will show the mana ability name, level, duration/power, cooldown, and mana cost. Players can see mana abilities they haven't unlocked yet in the level progression menu at levels of a multiple of 7. Those items will display a description of the mana ability and the duration/power of it at that particular level.
 ### List of mana abilities
