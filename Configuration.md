@@ -1,7 +1,7 @@
 # Aurelium Skills Configuration
 This is a complete guide to the `config.yml` file found in the `plugins/AureliumSkills` folder.
 
-Current Version: `Alpha 1.5.1`
+Current Version: `Alpha 1.5.2`
 
 ## Table of Contents
 * [**General**](#general)
@@ -15,6 +15,7 @@ Current Version: `Alpha 1.5.1`
   * [Worlds and Regions](#worlds-and-regions)
   * [Economy](#economy)
   * [Modifiers](#modifier)
+  * [Requirements](#requirement)
   * [Critical](#critical)
 * [**Skill Options**](#skill-options)
 * [**Stat Options**](#stat-options)
@@ -24,6 +25,8 @@ Current Version: `Alpha 1.5.1`
   * [Regeneration](#regeneration)
   * [Luck](#luck)
   * [Wisdom](#wisdom)
+* [**Ability Options**](#abilities)
+* [**Mana Ability Options**](#mana-abilities)
 
 ## General
 `data-save-period` - How often data should be saved, in ticks
@@ -144,6 +147,18 @@ Current Version: `Alpha 1.5.1`
   * `equip-blocked-materials` - A list of blocks that should not grant stats of armor when right-clicked; add to this list when stats are given but armor is not equipped.
 * `item:`
   * `check-period` - How often, in ticks, the item held in a player's hand should be checked for stat item modifiers (increase if you have lag)
+  * `enable-off-hand` - Whether stat modifiers should work in the off hand
+
+#### Requirement
+`requirement:`
+* `item:`
+  * `prevent-tool-use` - Whether block breaking should be blocked when a player does not meet a requirement
+  * `prevent-weapon-use` - Whether attacking entities should be blocked when a player does not meet a requirement
+  * `prevent-block-place` - Whether block placing should be blocked when a player does not meet a requirement
+  * `global` - Define item requirements that should apply to every item of that type. Format: '- [material] [skill_1]:[level_1] [skill_2]:[level_2] ...'
+* `armor:`
+  * `prevent-armor-equip` - Whether armor should be unable to be equipped when a player does not meet a requirement
+  * `global` - Define armor requirements that should apply to every item of that type. Format: '- [material] [skill_1]:[level_1] [skill_2]:[level_2] ...'
 
 #### Critical
 `critical:`
@@ -158,7 +173,6 @@ Current Version: `Alpha 1.5.1`
 * `max` - Defense option for the maximum amount of xp that can be gained at once
 * `min` - Defense option for the minimum amount of xp/damage required to gain any xp
 * `xp-gain-period` - Endurance option for how often endurance xp should be gained, in ticks
-* `types:` - A list of sources of xp of that skill, change how much base xp should be given for each source
 
 ## Stat Options
 #### Health
@@ -200,3 +214,17 @@ Current Version: `Alpha 1.5.1`
 * `anvil-cost-modifier` - The anvil XP cost reduced per Wisdom level
 * `experience-modifier` - The increase in vanilla experience gain per Wisdom level
 * `allow-over-max-mana` - Whether mana should stay when the Wisdom stat decreases so that the max mana goes below the current mana
+#### Abilities
+`abilities:`
+* `enabled` - Whether this ability should be enabled. Disabled abilities will not work and will not show up on menus.
+* `base` - The value for this ability at level 1. Values are the number that changes how powerful an ability is. The values can be seen in the level progression menu in each ability description.
+* `per-level` - How much the value should increase per ability level
+#### Mana Abilities
+`mana-abilities:`
+* `enabled` - Whether this mana ability should be enabled
+* `base-value` - The value for this mana ability at level 1. Values for mana abilities include durations (in seconds) and damages.
+* `value-per-level` - How much the value should increase per mana ability level
+* `cooldown` - The cooldown at level 1
+* `cooldown-per-level` - How much the cooldown should change per level (supports negative numbers)
+* `mana-cost` - How much mana the mana ability costs at level 1
+* `mana-cost-per-level` - How much the mana cost should change per level
