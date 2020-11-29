@@ -11,6 +11,8 @@ Replenish (Farming) - Replants crops automatically for a certain duration. Right
 Treecapitator (Foraging) - Breaks entire trees instantly for a certain duration. Right-click with an axe and break a log to activate. Works best with oak, birch, and spruce trees (One block wide). The algorithm is not final and will be improved later on to work perfectly with all tree types.
 
 Speed Mine (Mining) - Gives Haste 10 for a certain duration. Right-click with a pickaxe and break stone or an ore to activate.
+
+Sharp Hook (Fishing) - Deal damage to a hooked entity when left-clicking with a fishing rod'
 ### How do I disable mana?
 Mana can be essentially disabled through a few steps:
 1. Set all the `mana-cost` and `mana-cost-per-level` to `0` in `config.yml` under the `mana-abilities` section. This is the only thing required to functionality disable mana.
