@@ -40,6 +40,22 @@
   * default: op
 * aureliumskills.armor.modifier.removeall:
   * default: op
+* aureliumskills.item.requirement.add:
+  * default: op
+* aureliumskills.item.requirement.remove:
+  * default: op
+* aureliumskills.item.requirement.removeall:
+  * default: op
+* aureliumskills.item.requirement.list:
+  * default: op
+* aureliumskills.armor.requirement.add:
+  * default: op
+* aureliumskills.armor.requirement.remove:
+  * default: op
+* aureliumskills.armor.requirement.removeall:
+  * default: op
+* aureliumskills.armor.requirement.list:
+  * default: op
 * aureliumskills.multipliercommand:
   * default: op
 * aureliumskills.multiplier:
