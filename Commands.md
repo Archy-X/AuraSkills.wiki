@@ -44,6 +44,22 @@ Aliases: `/sk`, `/skills`, `/skill`
 `/sk armor modifier list` - Lists all item armor modifiers on the item held
 
 `/sk armor modifier removeall` - Removes all armor stat modifiers from the item held
+#### Requirement Commands
+`/sk item requirement add [skill] [level] (lore)` - Adds an item requirement to the item held, along with lore by default
+
+`/sk item requirement remove [skill] (lore)` - Removes an item requirement from the item held, and the lore associated with it by default
+
+`/sk item requirement list` - Lists the item requirements on the item held
+
+`/sk item requirement removeall` - Removes all item requirements from the item held
+
+`/sk armor requirement add [skill] [level] (lore)` - Adds an armor requirement to the item held, along with lore by default
+
+`/sk armor requirement remove [skill] (lore)` - Removes an armor requirement from the item held, and the lore associated with it by default
+
+`/sk armor requirement list` - Lists the armor requirements on the item held
+
+`/sk armor requirement removeall` - Removes all armor requirements from the item held
 #### Miscellaneous Commands
 `/sk lang [language]` - Changes your player language
 
