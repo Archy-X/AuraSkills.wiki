@@ -101,7 +101,7 @@ Current Version: `Alpha 1.5.2`
 * `update-period` - How often leaderboards should be updated, in ticks
 * `update-delay` - How long after server startup should the leaderboards be updated, in ticks (does not include the immediate update on startup)
 ## Gameplay
-`skill-level-requirements-multiplier` - Changes the equation that calculates xp level requirements; defaults to 100 (`XpRequired - Multiplier * (level - 2) ^ 2 + 100`)
+`skill-level-requirements-multiplier` - Changes the equation that calculates xp level requirements; defaults to 100 (`XpRequired = Multiplier * (level - 2) ^ 2 + 100`)
 
 `enable-skill-commands` - Whether skill name commands should be enabled such as `/farming` or `/mining` (Requires restart to have an effect)
 
