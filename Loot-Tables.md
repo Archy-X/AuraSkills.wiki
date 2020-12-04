@@ -41,3 +41,5 @@ Instead of using items as loot table entries, you can also use a command. Comman
 Format: `- cmd:[command]`
 
 The `[command]` does NOT contain a `/` and **does** support spaces. Note: You might need to wrap it around single quotes like this: `- 'cmd:say hi'`.
+
+You can use the `{player}` placeholder to replace the username of the player who activates the ability.
