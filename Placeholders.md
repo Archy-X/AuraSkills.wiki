@@ -1,6 +1,6 @@
 # PlacholderAPI Placeholders
 
-The placholders that Aurelium Skills currently has, no need for an ecloud expansion, works automatically. Text wrapped in [this] means you replace it with different text, such as skill names.
+The placeholders that Aurelium Skills currently has, no need for an ecloud expansion, works automatically. Text wrapped in [this] means you replace it with different text, such as skill names.
 
 * %aureliumskills_power% - Combined skill level
 * %aureliumskills_[skill]% - Level for a certain skill (ex: %aureliumskills_farming%)
