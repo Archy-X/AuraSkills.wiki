@@ -21,5 +21,10 @@ Welcome to the AureliumSkills wiki! Here you will find documentation on how to s
 
 [**Placeholders**](https://github.com/Archy-X/AureliumSkills/wiki/Placeholders)
 
+## Help
+[**FAQ**](https://github.com/Archy-X/AureliumSkills/wiki/FAQ)
+
+[**Common Issues**](https://github.com/Archy-X/AureliumSkills/wiki/Common-issues)
+
 
 
