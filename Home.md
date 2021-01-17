@@ -8,6 +8,8 @@ Welcome to the AureliumSkills wiki! Here you will find documentation on how to s
 [**Loot Tables**](https://github.com/Archy-X/AureliumSkills/wiki/Loot-Tables) - Guide to using `loot.yml`
 
 [**Sources Guide**](https://github.com/Archy-X/AureliumSkills/wiki/Sources) - Guide to using `sources_config.yml`
+
+[**Abilities Guide**](https://github.com/Archy-X/AureliumSkills/wiki/Abilities) - Guide to using `abilities_config.yml`
 ## Gameplay
 [**Stats Information and Calculations**](https://github.com/Archy-X/AureliumSkills/wiki/Stats-Information-and-Calculations)
 
