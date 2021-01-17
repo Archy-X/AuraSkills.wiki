@@ -23,6 +23,8 @@ Strength increases the damage a player does in attacks
 * How damage is calculated from strength:
   * `Damage = InitialDamage + (Stat.STRENGTH * Setting.STRENGTH_MODIFIER)`
   * Where Stat.Strength is the Strength Stat Level visible with /stats and Setting.STRENGTH_MODIFIER is the config option "strength.modifier" (Default value 0.1)
+* If use-percent is set to true:
+  * `Damage = InitialDamage * (1 + (Stat.STRENGTH * Setting.STRENGTH_MODIFIER) / 100)`
 
 ## **Toughness**
 Toughness decreases the damage dealt by enemy attacks
@@ -77,5 +79,5 @@ Increase Luck effect and chance for double drops
 Increases experience gained from any source and decreases anvil costs
 * `ExperienceGained = InitialExperience * (1 + (Stat.WISDOM * Setting.EXPERIENCE_MODIFIER))`
 * Setting.EXPERIENCE_MODIFIER is config option "wisdom.experience-modifier" (Default value 0.01)
-* `AnvilCost = InitialCost - (Stat.WISDOM * Setting.ANVIL_COST_MODIFIER)`
+* `NewCost = OriginalCost * (1 - (-1 * 1.025^(-1 * Stat.WISDOM * Setting.ANVIL_COST_MODIFIER) + 1))`
 * Setting.ANVIL_COST_MODIFIER is config option "wisdom.anvil-cost-modifier" (Default value 0.25)

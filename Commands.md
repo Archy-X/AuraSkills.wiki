@@ -1,7 +1,7 @@
 # Commands
 Syntax: `[this]` indicates a required argument, `(this)` is an optional argument. See [Permissions](https://github.com/Archy-X/AureliumSkills/wiki/Permissions) for more details about permissions.
 ## Skill Commands 
-Aliases: `/sk`, `/skills`, `/skill`
+Aliases: `/sk`, `/skills`, `/skill`. Any command that says /sk works with all the aliases.
 
 `/sk` - Opens the skill menu
 #### XP Commands
@@ -74,6 +74,16 @@ Aliases: `/sk`, `/skills`, `/skill`
 `/sk updateleaderboards` - Updates and sorts the leaderboards
 
 `/sk reload` - Reloads the config, messages, menus, loot tables, action bars, boss bars, and health and lucks stats.
+
+`sk resethealth` - Removes all AureliumSkills player health and luck attributes. Useful if you are uninstalling the plugin. This command can only be run through console and there should be no players online to work properly.
+#### Mana Commands
+`/mana (player)` - Shows how much mana you or another player has
+
+`/mana add [player] [amount] (allowOverMax) (silent)` - Adds mana to a player
+
+`/mana remove [player] [amount] (silent)` - Removes mana from a player. Mana cannot go below 0, any extra is ignored.
+
+`/mana set [player] [amount] (allowOverMax) (silent)` - Sets the mana of a player.
 ## Stats Commands
 `/stats` - Opens the stats menu
 ## Skill Name Commands

@@ -25,8 +25,6 @@ Current Version: `Alpha 1.5.2`
   * [Regeneration](#regeneration)
   * [Luck](#luck)
   * [Wisdom](#wisdom)
-* [**Ability Options**](#abilities)
-* [**Mana Ability Options**](#mana-abilities)
 
 ## General
 `data-save-period` - How often data should be saved, in ticks
@@ -52,6 +50,7 @@ Current Version: `Alpha 1.5.2`
 `action-bar:`
 * `enabled` - Whether the action bar should be enabled/disabled (Must be set to `true` to have any action bars; setting to `false` disables all action bar types)
 * `idle` - Controls the idle action bar (not gaining xp)
+* `ability` - Controls the action bar for ability messages (raise/lower, activate, etc.). If set the false, the ability messages will be sent through chat instead.  
 * `xp` - Controls the action bar for gaining xp (not maxed)
 * `maxed` - Controls the action bar when xp is gained in a maxed skill
 * `update-period` - How often the action bar should update, in ticks (Increase this value if action bar is causing lag)
@@ -148,6 +147,7 @@ Current Version: `Alpha 1.5.2`
 * `item:`
   * `check-period` - How often, in ticks, the item held in a player's hand should be checked for stat item modifiers (increase if you have lag)
   * `enable-off-hand` - Whether stat modifiers should work in the off hand
+* `auto-convert-from-legacy` - Whether the old modifier nbt format should be converted to the new one. Set to false if you are having performance issues and all your items have been converted.
 
 #### Requirement
 `requirement:`
@@ -184,10 +184,11 @@ Current Version: `Alpha 1.5.2`
 * `force-base-health` - If enabled, base health will be forced to 20 every time health updates (only enable if you are having plugin compatibility issues)
 #### Strength
 `strength:`
-* `modifier` - How much vanilla damage should be added for every Strength level (2 = 1 vanilla heart of damage). By default it is 0.05, which means that every 20 Strength levels, players will do half a heart more damage.
+* `modifier` - How much vanilla damage should be added for every Strength level (2 = 1 vanilla heart of damage). If use-percent is set to true, the new damage is `damage = originalDamage * (1 + (strength * modifier) / 100)`. 
 * `hand-damage` - Whether strength should work on fists and items that aren't tools or weapons)
 * `bow-damage` - Whether strength should apply for bows
 * `display-damage-with-health-scaling` - Whether the Strength descriptors in the stats menu should display damage with `health.hp-indicator-scaling`
+* `use-percent` - Whether strength should be calculated on a percentage basis, rather than adding. This will make the base damage more important so waiting for the attack cooldown and using a better weapon will be more important. If this is true, the recommended modifier is 0.63.
 #### Toughness
 `toughness:`
 * `new-modifier` - Controls the power of the Toughness stat in reducing damage (See [this](https://github.com/Archy-X/AureliumSkills/wiki/Stats-Information-and-Calculations) for more info)
@@ -214,17 +215,4 @@ Current Version: `Alpha 1.5.2`
 * `anvil-cost-modifier` - The anvil XP cost reduced per Wisdom level
 * `experience-modifier` - The increase in vanilla experience gain per Wisdom level
 * `allow-over-max-mana` - Whether mana should stay when the Wisdom stat decreases so that the max mana goes below the current mana
-#### Abilities
-`abilities:`
-* `enabled` - Whether this ability should be enabled. Disabled abilities will not work and will not show up on menus.
-* `base` - The value for this ability at level 1. Values are the number that changes how powerful an ability is. The values can be seen in the level progression menu in each ability description.
-* `per-level` - How much the value should increase per ability level
-#### Mana Abilities
-`mana-abilities:`
-* `enabled` - Whether this mana ability should be enabled
-* `base-value` - The value for this mana ability at level 1. Values for mana abilities include durations (in seconds) and damages.
-* `value-per-level` - How much the value should increase per mana ability level
-* `cooldown` - The cooldown at level 1
-* `cooldown-per-level` - How much the cooldown should change per level (supports negative numbers)
-* `mana-cost` - How much mana the mana ability costs at level 1
-* `mana-cost-per-level` - How much the mana cost should change per level
+* `max-mana-per-wisdom` - How much the max mana should increase per wisdom level

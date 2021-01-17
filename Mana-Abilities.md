@@ -13,6 +13,12 @@ Treecapitator (Foraging) - Breaks entire trees instantly for a certain duration.
 Speed Mine (Mining) - Gives Haste 10 for a certain duration. Right-click with a pickaxe and break stone or an ore to activate.
 
 Sharp Hook (Fishing) - Deal damage to a hooked entity when left-clicking with a fishing rod'
+
+Terraform (Excavation) - Break blocks instantly in a 4 block radius in the same layer when digging. You must use a shovel and extra blocks broken must be the same type and in a single connected vein. Right click shovel and dig block to activate.
+
+Charged Shot (Archery) - Arrows you shoot will deal more damage based on how far the bow was pulled back, consuming mana in the process. Does more damage per mana consumed. Left click a bow to toggle charged shot mode.
+
+Absorption (Defense) - Incoming damage will decrease mana by 2x Minecraft damage instead of your health. Mana will not regenerate while Absorption is active. Left click shield and take damage to activate.
 ### How do I disable mana?
 Mana can be essentially disabled through a few steps:
 1. Set all the `mana-cost` and `mana-cost-per-level` to `0` in `config.yml` under the `mana-abilities` section. This is the only thing required to functionality disable mana.

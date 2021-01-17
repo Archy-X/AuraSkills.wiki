@@ -16,6 +16,16 @@
   * default: true
 * aureliumskills.skill.reset:
   * default: op
+* aureliumskills.mana:
+  * default: true
+* aureliumskills.mana.add:
+  * default: op
+* aureliumskills.mana.set:
+  * default: op
+* aureliumskills.mana.remove:
+  * default: op
+* aureliumskills.mana.other:
+  * default: op
 * aureliumskills.modifier.add:
   * default: op
 * aureliumskills.modifier.remove:
@@ -58,8 +68,11 @@
   * default: op
 * aureliumskills.multipliercommand:
   * default: op
-* aureliumskills.multiplier:
+* aureliumskills.multiplier.(percent)
   * default: false
+  * To get a 2x multiplier, use aureliumskills.multiplier.100
+  * If a player has multiplier multipliers, they will add together.  
+  * Applies to all skills
 * aureliumskills.help:
   * default: true
 * aureliumskills.skills:
