@@ -21,6 +21,6 @@ Charged Shot (Archery) - Arrows you shoot will deal more damage based on how far
 Absorption (Defense) - Incoming damage will decrease mana by 2x Minecraft damage instead of your health. Mana will not regenerate while Absorption is active. Left click shield and take damage to activate.
 ### How do I disable mana?
 Mana can be essentially disabled through a few steps:
-1. Set all the `mana-cost` and `mana-cost-per-level` to `0` in `config.yml` under the `mana-abilities` section. This is the only thing required to functionality disable mana.
+1. Set all the `mana_cost` and `mana_cost_per_level` to `0` in `abilities_config.yml` under the `mana_abilities` section. This is the only thing required to functionality disable mana.
 2. Remove mana from the action bar by editing the messages under `action_bar` in the messages files. You may want to consider disabling the action bar entirely in `config.yml` under `action-bar`.
 2. Rename messages to remove mentions of mana. For example, Mana Ability could be renamed to Active Ability or similar. Most of the messages that mention mana are in the `menus` section of the messages files. You would also want to remove mentions of mana cost and rename level up messages in the `leveler` section.
