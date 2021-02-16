@@ -30,7 +30,7 @@ Strength increases the damage a player does in attacks
 Toughness decreases the damage dealt by enemy attacks
 * Toughness is applied on EntityDamageEvent
 * How Toughness is calculated:
-  * `Damage = OriginalDamage * (1 - (-1 * (1.01)^(-1 * Stat.TOUGHNESS * Setting.TOUGHNESS_MODIFIER) + 1)`
+  * `Damage = OriginalDamage * (1 - (-1 * (1.01)^(-1 * Stat.TOUGHNESS * Setting.TOUGHNESS_MODIFIER) + 1))`
   * Where Stat.Toughness is the Toughness Stat Level visible with /stats and Setting.Toughness_MODIFIER is the config option "toughness.new-modifier" (Default value 1)
 
 ## **Regeneration**
