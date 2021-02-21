@@ -16,6 +16,8 @@ Welcome to the AureliumSkills wiki! Here you will find documentation on how to s
 [**Stat Modifiers**](https://github.com/Archy-X/AureliumSkills/wiki/Modifiers)
 
 [**Mana Abilities**](https://github.com/Archy-X/AureliumSkills/wiki/Mana-Abilities)
+
+[**Health**](https://github.com/Archy-X/AureliumSkills/wiki/Health)
 ## Usage
 [**Commands**](https://github.com/Archy-X/AureliumSkills/wiki/Commands)
 
