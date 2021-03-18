@@ -165,6 +165,10 @@ Current Version: `Alpha 1.5.2`
 * `base-multiplier` - The base damage multiplier for critical hits
 * `enabled` - Options in this category control whether that item type should be able to deal critical hits. (`hand` is for empty fist, `other` is for holding any other item not on the list)
 
+#### Menus
+`menus:`
+* `placeholder-api` - Whether PlaceholderAPI placeholders should be used in menus.
+
 ## Skill Options
 `<skill>:`
 * `enabled` - Whether this skill should be enabled
@@ -185,6 +189,13 @@ Current Version: `Alpha 1.5.2`
 * `hp-indicator-scaling` - How much vanilla hp should be multiplied by for display on the action bar and menus (Does not affect actual health, purely visual)
 * `update-delay` - How many ticks the plugin should wait before updating health on world switches (keep at 0 unless you are having plugin compatibility issues)
 * `force-base-health` - If enabled, base health will be forced to 20 every time health updates (only enable if you are having plugin compatibility issues)
+* `hearts` - This section is used to change the hearts shown for different health ranges. The key is the number of hearts and the value is the minecraft health that amount of hearts is unlocked at. 
+  For example, if two entries are '12': 29 and '13': 37, this means the player will have 12 hearts shown on their screen when their minecraft health is from 29 (inclusive) to 37 (exclusive).
+  The values are not the HP shown on the action bar. To find the HP from the action bar the value is, multiply it by the health.hp-indicator-scaling option (default is 5).
+  This supports hearts below 10 and hearts above 20, just add entries with the key as the number of hearts.
+  The order of keys and values should be sequential, otherwise higher heart entries will override lower ones.
+  This is purely cosmetic, changing these options does not change the actual hp you have.
+  This only works if you have health.health-scaling set to true.
 #### Strength
 `strength:`
 * `modifier` - How much vanilla damage should be added for every Strength level (2 = 1 vanilla heart of damage). If use-percent is set to true, the new damage is `damage = originalDamage * (1 + (strength * modifier) / 100)`. 
