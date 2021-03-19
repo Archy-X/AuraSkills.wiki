@@ -1,0 +1,18 @@
+### Configuration:
+  - [Configuration](Configuration)
+  - [Messages](Messages-Guide) 
+  - [Loot Tables](Loot-Tables)
+  - [Sources](Sources)
+### Gameplay:
+  - [Stats](Stats-Information-and-Calculations)
+  - [Stat Modifiers](Stat-Modifiers)
+  - [Mana Abilities](Mana-Abilities)
+  - [Health](Health)
+### Usage:
+  - [Commands](Commands)
+  - [Permissions](Permissions)
+  - [Placeholders](Placeholders)
+### Help:
+  - [FAQ](FAQ)
+  - [Common Issues](Common-Issues)
+ 
