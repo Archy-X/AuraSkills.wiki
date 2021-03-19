@@ -5,7 +5,7 @@
   - [Sources](Sources)
 ### Gameplay:
   - [Stats](Stats-Information-and-Calculations)
-  - [Stat Modifiers](Stat-Modifiers)
+  - [Stat Modifiers](Modifiers)
   - [Mana Abilities](Mana-Abilities)
   - [Health](Health)
 ### Usage:
