@@ -9,3 +9,5 @@ Restart the server. You likely reloaded the server, which you should NEVER do! R
 No. Too much would have to be recoded and features would be cut. The real question is why are you still using a 5 year old version?
 ## Is there a developer API?
 Yes, find the dependency info at the bottom of the README. The main class is AureliumAPI, which contains static methods you can use.
+## The extra health is still there when I remove the plugin
+To uninstall, put the plugin back and run skills resethealth in the console when no players are online. Then immediately remove the plugin and restart.
