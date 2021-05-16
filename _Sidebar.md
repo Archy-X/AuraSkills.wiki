@@ -15,4 +15,5 @@
 ### Help:
   - [FAQ](FAQ)
   - [Common Issues](Common-Issues)
+  - [Beta API Changes)(Beta-API-Changes)
  
