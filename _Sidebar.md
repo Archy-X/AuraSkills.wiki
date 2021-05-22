@@ -16,4 +16,5 @@
   - [FAQ](FAQ)
   - [Common Issues](Common-Issues)
   - [Beta API Changes](Beta-API-Changes)
+  - [Important Information Before Updating to Beta](Important-Information-Before-Updating-to-Beta)
  
