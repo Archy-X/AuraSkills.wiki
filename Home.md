@@ -32,5 +32,7 @@ Welcome to the AureliumSkills wiki! Here you will find documentation on how to s
 
 [**Beta API Changes**](https://github.com/Archy-X/AureliumSkills/wiki/Beta-API-Changes)
 
+[**Important Information Before Updating to Beta**](https://github.com/Archy-X/AureliumSkills/wiki/Important-Information-Before-Updating-to-Beta)
+
 
 
