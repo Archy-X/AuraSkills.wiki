@@ -1,7 +1,7 @@
 # Aurelium Skills Configuration
 This is a complete guide to the `config.yml` file found in the `plugins/AureliumSkills` folder.
 
-Current Version: `Alpha 1.5.2`
+Current Version: `Beta 1.0.0`
 
 ## Table of Contents
 * [**General**](#general)
@@ -27,7 +27,6 @@ Current Version: `Alpha 1.5.2`
   * [Wisdom](#wisdom)
 
 ## General
-`data-save-period` - How often data should be saved, in ticks
 
 #### MySQL
 `mysql:`
@@ -38,6 +37,8 @@ Current Version: `Alpha 1.5.2`
 * `database` - Database name (must be created already)
 * `username` - MySQL username
 * `password` - MySQL password
+* `load-delay` - Number of ticks to delay loading data after a player joins, useful for syncing multiple servers to a single database
+* `always-load-on-join` - If true, player data will always be loaded from the database when a player joins, regardless if it is already in memory
 
 #### Languages
 `default-language` - The default language for players; must have a file that matches (ex: `messages_en.yml` for `en`)
@@ -49,7 +50,7 @@ Current Version: `Alpha 1.5.2`
 #### Action Bar
 `action-bar:`
 * `enabled` - Whether the action bar should be enabled/disabled (Must be set to `true` to have any action bars; setting to `false` disables all action bar types)
-* `idle` - Controls the idle action bar (not gaining xp)
+* `idle` - Controls the idle action bar (not gaining xp). **Enable this if you want the action bar to always display.**
 * `ability` - Controls the action bar for ability messages (raise/lower, activate, etc.). If set the false, the ability messages will be sent through chat instead.  
 * `xp` - Controls the action bar for gaining xp (not maxed)
 * `maxed` - Controls the action bar when xp is gained in a maxed skill
@@ -168,6 +169,13 @@ Current Version: `Alpha 1.5.2`
 #### Menus
 `menus:`
 * `placeholder-api` - Whether PlaceholderAPI placeholders should be used in menus.
+
+#### Miscellaneous
+`check-for-updates` - Whether the plugin should check for new updates on startup and when a player with the `aureliumskills.checkupdates` permission joins
+
+`automatic-backups:`
+* `enabled` - Whether automatic backups should be taken on server shutdown
+* `minimum-interval-hours` - The minimum interval, in hours, between automatic backups. Automatic backups will only be taken at least this amount of hours after the last one.
 
 ## Skill Options
 `<skill>:`
