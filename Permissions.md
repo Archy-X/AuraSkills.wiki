@@ -73,6 +73,9 @@
   * To get a 2x multiplier, use aureliumskills.multiplier.100
   * If a player has multiplier multipliers, they will add together.  
   * Applies to all skills
+* aureliumskills.multiplier.(skill).(percent)
+  * default: false
+  * Multiplier that only applies to one skill
 * aureliumskills.help:
   * default: true
 * aureliumskills.skills:
@@ -117,3 +120,9 @@
   * default: true
 * aureliumskills.forging:
   * default: true
+* aureliumskills.backup.save
+  * default: op
+* aureliumskills.backup.load
+  * default: op
+* aureliumskills.checkupdates:
+  * default: op
