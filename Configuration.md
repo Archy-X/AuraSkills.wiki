@@ -156,10 +156,10 @@ Current Version: `Beta 1.0.0`
   * `prevent-tool-use` - Whether block breaking should be blocked when a player does not meet a requirement
   * `prevent-weapon-use` - Whether attacking entities should be blocked when a player does not meet a requirement
   * `prevent-block-place` - Whether block placing should be blocked when a player does not meet a requirement
-  * `global` - Define item requirements that should apply to every item of that type. Format: '- [material] [skill_1]:[level_1] [skill_2]:[level_2] ...'
+  * `global` - Define item requirements that should apply to every item of that type. Format: - '[material] [skill_1]:[level_1] [skill_2]:[level_2] ...'
 * `armor:`
   * `prevent-armor-equip` - Whether armor should be unable to be equipped when a player does not meet a requirement
-  * `global` - Define armor requirements that should apply to every item of that type. Format: '- [material] [skill_1]:[level_1] [skill_2]:[level_2] ...'
+  * `global` - Define armor requirements that should apply to every item of that type. Format: - '[material] [skill_1]:[level_1] [skill_2]:[level_2] ...'
 
 #### Critical
 `critical:`
