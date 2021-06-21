@@ -11,7 +11,7 @@ Aliases: `/sk`, `/skills`, `/skill`. Any command that says /sk works with all th
 
 `/sk xp remove [player] [skill] [amount]` - Removes skill XP from a player in a certain skill
 #### Leaderboard Commands
-`/sk top (page)` or `/sk top [skill] (page)` - Shows the top players in a skill (Alias: `/skilltop`)
+`/sk top (page)` or `/sk top [skill] (page)` or `/sk top average (page)` - Shows the top players in a skill (Alias: `/skilltop`)
 
 `/sk rank` - Shows your skill rankings (Alias: `/skillrank`)
 #### Skill Commands
@@ -76,6 +76,10 @@ Aliases: `/sk`, `/skills`, `/skill`. Any command that says /sk works with all th
 `/sk reload` - Reloads the config, messages, menus, loot tables, action bars, boss bars, and health and lucks stats.
 
 `sk resethealth` - Removes all AureliumSkills player health and luck attributes. Useful if you are uninstalling the plugin. This command can only be run through console and there should be no players online to work properly.
+#### Backup Commands
+`/backup save` - Saves a backup of the current skill data to the backups folder.
+
+`/backup load [file]` - Loads a backup from the backups folder. You must specify the exact file name, including the file extension. This will override the current skill data, so it is advised to take a backup before loading one.
 #### Mana Commands
 `/mana (player)` - Shows how much mana you or another player has
 

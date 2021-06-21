@@ -40,7 +40,10 @@ The options:
 * `max_level` - The maximum mana ability level. It works the same as max_level for regular abilities.
 
 Other options:
-* `require_sneak` in speed_mine - If set to true, the player must be sneaking (shifting) to raise their pickaxe.
+* `require_sneak` in replenish, treecapitator, speed_mine, and terraform - If set to true, the player must be sneaking (shifting) to raise their pickaxe.
 * `display_damage_with_scaling` in sharp_hook - Whether the damage displayed in the menu should use the hp_indicator_scaling.
-* `enable_sound` in sharp_hook - Whether the sound should be played when the player attacks with Sharp Hook.
+* `enable_sound` in sharp_hook and charged_shot - Whether the sound should be played when the player attacks with Sharp Hook and Charged Shot
 * `enable_particles` in absorption - Whether a pink circle of particles should show when damaged with Absorption activated.
+* `check_offhand` in replenish, treecapitator, speed_mine, and terraform - If set to true, the tool will not be raised if the player right clicks with a block in their offhand that they placed (such as torches).
+* `sneak_offhand_bypass` in replenish, treecapitator, speed_mine, and terraform - If set to true, sneaking will disable the offhand check and will always raise the tool.
+* `enable_message` in charged_shot - Whether a chat message should be sent when firing a bow with Charged Shot.
