@@ -88,3 +88,11 @@ Aliases: `/sk`, `/skills`, `/skill`. Any command that says /sk works with all th
 `/stats` - Opens the stats menu
 ## Skill Name Commands
 `/[skill]` - Opens the level progression menu directly for a specific skill, can be enabled/disabled in config (ex: /farming, /archery, /healing)
+## Item Registry Commands
+`/sk claimitems` - Opens the unclaimed items menu to claim unclaimed items
+
+`/sk item register [key]` - Registers the held item to a unique key
+
+`/sk item unregsiter [key]` - Unregisters an item
+
+`/sk item give [player] [key] (amount)` - Gives a registered item to a player. If the player does not have enough inventory space, the item will be added to the player's unclaimed items.

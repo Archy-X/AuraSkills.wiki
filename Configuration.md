@@ -39,6 +39,7 @@ Current Version: `Beta 1.0.0`
 * `password` - MySQL password
 * `load-delay` - Number of ticks to delay loading data after a player joins, useful for syncing multiple servers to a single database
 * `always-load-on-join` - If true, player data will always be loaded from the database when a player joins, regardless if it is already in memory
+* `ssl` - Whether to use SSL
 
 #### Languages
 `default-language` - The default language for players; must have a file that matches (ex: `messages_en.yml` for `en`)
@@ -188,6 +189,7 @@ Current Version: `Beta 1.0.0`
 * `damage-based` - Archery and Fighting options to grant XP every time a player attacks per damage dealt instead of killing the mob. WARNING: This still uses the values in sources_config.yml as the XP granted PER VANILLA DAMAGE for each type of mob. You should significantly lower and equalize the archery and fighting values in sources_config.yml if you want to keep the progression similar to before.
 * `spawner-multiplier` - Archery and Fighting options to change the XP gained from mobs spawned from spawners. Set to 0 to disable XP from mob spawners; set to 1 to mathc regular mobs (1 by default). The XP gained is the spawner-multiplier value multiplied by the XP a normal mob of that type would give.
 * `allow-shield-blocking` - Defense option to allow Defense XP gain when blocking with a shield (false by default)
+* `give-xp-on-takout` - Alchemy option to reward XP when the potion is taken out of the brewing stand.
 
 ## Stat Options
 #### Health

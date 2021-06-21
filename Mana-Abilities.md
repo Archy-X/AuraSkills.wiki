@@ -19,6 +19,8 @@ Terraform (Excavation) - Break blocks instantly in a 4 block radius in the same 
 Charged Shot (Archery) - Arrows you shoot will deal more damage based on how far the bow was pulled back, consuming mana in the process. Does more damage per mana consumed. Left click a bow to toggle charged shot mode.
 
 Absorption (Defense) - Incoming damage will decrease mana by 2x Minecraft damage instead of your health. Mana will not regenerate while Absorption is active. Left click shield and take damage to activate.
+
+Lightning Blade (Fighting) - Increases attack speed by _% for _ seconds. Right click sword and attack mob to activate.
 ### How do I disable mana?
 Mana can be essentially disabled through a few steps:
 1. Set all the `mana_cost` and `mana_cost_per_level` to `0` in `abilities_config.yml` under the `mana_abilities` section. This is the only thing required to functionality disable mana.
