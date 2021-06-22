@@ -22,6 +22,7 @@ sources:
 ```
 
 ## Custom Mobs
+**Note: Custom Mobs and MythicMobs support has been removed since Beta 1.1.1, see update changelog for more info.**
 The sources config supports custom mobs for Fighting and Archery using MythicMobs.
 
 Just like custom block XP sources, add the "custom:" section under fighting and archery in "sources_config.yml". Under the section, the keys are the MythicMobs mob internal name and the value is the xp amount. Mob names are case sensitive!
