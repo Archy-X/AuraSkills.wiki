@@ -1,7 +1,7 @@
 ## Introduction
-Rewards are a new
+Rewards are a way of granting rewards or performing actions when a player level ups skills.
 ## Yaml Syntax
-Configuring rewards requires an obscure Yaml syntax that you might not have seen before, technically known as map lists. These are simply a list comprised of multiple line components, similar to an array of objects in JSON. Map lists are defined like this:
+Configuring rewards requires Yaml syntax that you might not have seen before, technically known as map lists. These are simply a list comprised of multiple line components, similar to an array of objects in JSON. Map lists are defined like this:
 ```
 patterns:
   - type: stat # Start of first object in list
