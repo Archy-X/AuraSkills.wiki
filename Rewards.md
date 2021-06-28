@@ -1,7 +1,7 @@
 ## Introduction
 Rewards are a way of granting rewards or performing actions when a player level ups skills.
 ## Yaml Syntax
-Configuring rewards requires Yaml syntax that you might not have seen before, technically known as map lists. These are simply a list comprised of multiple line components, similar to an array of objects in JSON. Map lists are defined like this:
+Configuring rewards requires Yaml syntax that you might not have seen before, technically known as map lists. These are simply lists comprised of multiple line components, similar to an array of objects in JSON. Map lists are defined like this:
 ```
 patterns:
   - type: stat # Start of first object in list
@@ -29,3 +29,5 @@ The `start` value is the skill level the reward should first appear at; this sho
 The `interval` is the difference between consecutive rewards; an interval of 2 means the reward appears every other level (2, 4, 6,...). The default `interval` is 1. 
 
 The `stop` number is the maximum level the should appear at, which may or may not be a level the reward would actually be at calculated by the `start` and `interval`. It simply means that there will only be that reward below or at the specified `stop` level. This defaults to the max skill level defined by the `max-level` option of that skill in config.yml.
+### Levels section
+The levels section is for defining single rewards at a specific level. You must first define a section of the level you want to define for,
