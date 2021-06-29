@@ -47,6 +47,8 @@ Example:
   stat: strength
   value: 1
 ```
+
+Want to remove the default stat rewards? You can do so by making the patterns section empty using `patterns: []`. However, you may need to adjust menu message newlines in the messages file to remove extra spaces when there are no stat rewards.
 ### Command Rewards (`command`)
 Command rewards allow you to execute any command, either through console or the player.
 
