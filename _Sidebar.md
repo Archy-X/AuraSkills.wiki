@@ -4,6 +4,7 @@
   - [Rewards](Rewards)
   - [Loot Tables](Loot-Tables)
   - [Sources](Sources)
+  - [Abilities](Abilities)
 ### Gameplay:
   - [Stats](Stats-Information-and-Calculations)
   - [Stat Modifiers](Modifiers)
