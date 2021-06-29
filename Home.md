@@ -30,7 +30,7 @@ Welcome to the AureliumSkills wiki! Here you will find documentation on how to s
 ## Help
 [**FAQ**](https://github.com/Archy-X/AureliumSkills/wiki/FAQ)
 
-[**Common Issues**](https://github.com/Archy-X/AureliumSkills/wiki/Common-issues)
+[**Incompatibilities**](https://github.com/Archy-X/AureliumSkills/wiki/Incompatibilities)
 
 [**Beta API Changes**](https://github.com/Archy-X/AureliumSkills/wiki/Beta-API-Changes)
 
