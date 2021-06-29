@@ -15,7 +15,7 @@ Pay attention to the spacing between the hyphen and the previous section, which 
 ## File Structure
 Rewards are configurable in files in the `AureliumSkils/rewards` folder and the name of the file corresponds to the skill it configures (eg. farming.yml controls Farming rewards only). You will already see files for each skill containing the default rewards. Each file is split into two main sections, `patterns` and `levels`.
 ### Patterns Section
-The patterns section is for rewards that repeat in a regular pattern within a skill's progression. Each reward in this section should have a `pattern` section that can define a `start`, `interval`, and `stop`. 
+The patterns section is for rewards that repeat in a regular pattern within a skill's progression. Each reward in this section should have a `pattern` section that can define a `start`, `interval`, and `stop`. Patterns can be used for every type of reward.
 
 The `start` value is the skill level the reward should first appear at; this should be at least 2 since the first level up possible is from level 1 to 2. If `start` isn't specified, it will default to 2. 
 
