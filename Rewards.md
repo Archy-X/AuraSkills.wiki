@@ -1,5 +1,5 @@
 ## Introduction
-Rewards are a way of granting rewards or performing actions when a player level ups skills. There are many different types of rewards, including stats, commands, permissions, items, and money. Rewards also support custom messages in menus and level-up chat messages.
+Rewards are a way of customizing rewards and performing actions when a player level ups skills. There are many different types of rewards, including stats, commands, permissions, items, and money. Rewards also support custom messages in menus and level-up chat messages.
 ### Yaml Syntax
 Configuring rewards requires Yaml syntax that you might not have seen before, technically known as map lists. These are simply lists comprised of multiple line components, similar to an array of objects in JSON. Map lists are defined like this:
 ```
@@ -28,6 +28,7 @@ The levels section is for defining single rewards at a specific level. You must 
 levels:
   5:
     - type: command
+      executor: console
       command: say hi
 ```
 This command reward will be executed when the player levels up to skill level 5.
@@ -98,6 +99,23 @@ Example:
 - type: item
   key: some_item_key
   amount: 24
+```
+### Money Rewards (`money`)
+Money rewards simply give money on level up through Vault Economy.
+
+Keys:
+* `amount` - The amount of money to give
+
+Example:
+```
+- type: money
+  amount: 1000
+```
+If you don't use Vault or have special currencies, you can still give money using command rewards. You can also make complex amount equations easily through pattern command rewards combined with the {level} placeholder and PlaceholderAPI math placeholders. Here is an example:
+```
+- type: command
+  executor: console
+  command: eco give {player} %math_{level}*2+100%
 ```
 ## Messages
 Command, permission, and item rewards support custom menu and chat messages. The `menu_message` key is for the message that will show on the level item in the level progression menu (accessible by clicking any skill in the /skills menu). This will appear under the "Rewards:" section right after stat rewards and before ability unlock/level ups. The `chat_message` key is for the message that will show on the list of rewards in chat when the player levels up. If the `menu_message` and `chat_message` you want are the same, you can simply use `message` instead as a shorthand.
