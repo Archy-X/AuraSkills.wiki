@@ -11,7 +11,7 @@ patterns:
     stat: health
     value: 1.5
 ```
-Pay attention to the spacing between the hyphen and the previous section, which should be the same amount of space as a regular sub-section. Therefore, the start of your values from the previous section name should be double the space between normal sub-sections.
+Pay attention to the spacing between the hyphen and the previous section, which should be the same amount of space as a regular sub-section. Therefore, the space between the start of your map list values from the previous section name should be double the space between normal sub-sections.
 ## File Structure
 Rewards are configurable in files in the rewards folder and the name of the file corresponds to the skill it configures (eg. farming.yml controls Farming rewards only). Each file is split into two main sections, `patterns` and `levels`.
 ### Patterns Section
