@@ -1,6 +1,7 @@
 ### Configuration:
   - [Configuration](Configuration)
   - [Messages](Messages-Guide) 
+  - [Rewards](Rewards)
   - [Loot Tables](Loot-Tables)
   - [Sources](Sources)
 ### Gameplay:
