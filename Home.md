@@ -1,3 +1,5 @@
+## The wiki has been moved to https://wiki.aurelium.dev/skills/. This wiki will continue to exist but will not be updated.
+
 Welcome to the AureliumSkills wiki! Here you will find documentation on how to set up, configure, and use the plugin.
 
 ## Configuration
