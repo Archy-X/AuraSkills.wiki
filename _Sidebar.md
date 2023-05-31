@@ -11,7 +11,6 @@
   - [Health](Health)
 ### Usage:
   - [Commands](Commands)
-  - [Permissions](Permissions)
   - [Placeholders](Placeholders)
 ### Help:
   - [FAQ](FAQ)
