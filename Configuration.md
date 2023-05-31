@@ -1,3 +1,5 @@
+# This page has been moved to the [new wiki](https://wiki.aurelium.dev/skills/config/main-config)
+
 # Aurelium Skills Configuration
 This is a complete guide to the `config.yml` file found in the `plugins/AureliumSkills` folder.
 
