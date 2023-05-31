@@ -1,3 +1,5 @@
+# This page has been moved to the [new wiki](https://wiki.aurelium.dev/skills/usage/placeholders)
+
 # PlacholderAPI Placeholders
 
 The placeholders that Aurelium Skills currently has, no need for an ecloud expansion, works automatically. Text wrapped in [this] means you replace it with different text, such as skill names.
