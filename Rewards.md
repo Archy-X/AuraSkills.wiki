@@ -1,3 +1,5 @@
+# This page has been moved to the [new wiki](https://wiki.aurelium.dev/skills/config/rewards)
+
 ## Introduction
 Rewards are a powerful way of performing actions or giving things when a player levels skills. There are many different types of rewards, including stats, commands, permissions, items, and money. Rewards also support custom messages in menus and level-up chat messages.
 ### Yaml Syntax
