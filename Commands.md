@@ -1,3 +1,5 @@
+# This page has been moved to the [new wiki](https://wiki.aurelium.dev/skills/usage/commands)
+
 # Commands
 Syntax: `[this]` indicates a required argument, `(this)` is an optional argument. See [Permissions](https://github.com/Archy-X/AureliumSkills/wiki/Permissions) for more details about permissions.
 ## Skill Commands 
